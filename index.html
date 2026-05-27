@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Southeast Texas Lawn Grasses: Invasion, Impact, and Native Alternatives</title>
+    <meta
+      name="description"
+      content="An interactive guide to invasive lawn grasses in Southeast Texas, how turf monocultures affect ecosystems, and why native grasses are better for beauty, wildlife, soil, and flood resilience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Return to top">
+        <span class="brand-mark">SETX</span>
+        <span>Native Lawn Guide</span>
+      </a>
+      <nav aria-label="Page sections">
+        <a href="#invaders">Invaders</a>
+        <a href="#why-care">Why care</a>
+        <a href="#native-benefits">Native benefits</a>
+        <a href="#action-plan">Action plan</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Southeast Texas • yards, bayous, prairies, and neighborhoods</p>
+          <h1>When a lawn becomes a monoculture, the ecosystem pays rent.</h1>
+          <p class="hero-lede">
+            Common aggressive turf grasses can escape yards, flatten biodiversity, weaken soil structure, and
+            turn “green” landscapes into food-chain dead zones. Native grasses offer the same curb appeal with
+            deeper roots, better water handling, and actual habitat value.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#impact-lab">Explore the impact lab</a>
+            <a class="button ghost" href="#native-benefits">See native swaps</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Animated comparison of shallow lawn roots and deep native roots">
+          <div class="sky">
+            <div class="sun"></div>
+            <div class="cloud cloud-one"></div>
+            <div class="cloud cloud-two"></div>
+          </div>
+          <div class="grass-stage">
+            <div class="grass-side turf">
+              <span class="label">turf monoculture</span>
+              <div class="blades">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="soil">
+                <span class="root short"></span>
+                <span class="root short delay"></span>
+                <span class="root tiny"></span>
+              </div>
+            </div>
+            <div class="grass-side native">
+              <span class="label">native grass mix</span>
+              <div class="blades native-blades">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="soil">
+                <span class="root deep"></span>
+                <span class="root deeper delay"></span>
+                <span class="root web"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip reveal" aria-label="Key concepts">
+        <article>
+          <span class="stat">1</span>
+          <p>Single-species lawns remove variety from the ground layer.</p>
+        </article>
+        <article>
+          <span class="stat">3–15 ft</span>
+          <p>Many native prairie grasses can root far deeper than standard turf.</p>
+        </article>
+        <article>
+          <span class="stat">More life</span>
+          <p>Native seed heads, stems, and leaves feed insects, birds, and soil microbes.</p>
+        </article>
+      </section>
+
+      <section class="section" id="invaders">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The usual suspects</p>
+          <h2>Aggressive lawn and pasture grasses in Southeast Texas</h2>
+          <p>
+            The problem is not “grass” in general. It is aggressive, low-diversity turf or pasture species that
+            spread by runners, rhizomes, seed, mowing fragments, or dumped soil and then outcompete diverse native
+            plant communities.
+          </p>
+        </div>
+
+        <div class="grass-grid">
+          <button class="grass-card reveal active" data-grass="bermuda">
+            <span class="card-kicker">Cynodon dactylon</span>
+            <strong>Bermudagrass</strong>
+            <small>Fast runners, dense mats, hard to remove</small>
+          </button>
+          <button class="grass-card reveal" data-grass="torpedo">
+            <span class="card-kicker">Panicum repens</span>
+            <strong>Torpedograss</strong>
+            <small>Wetland invader with sharp rhizomes</small>
+          </button>
+          <button class="grass-card reveal" data-grass="johnson">
+            <span class="card-kicker">Sorghum halepense</span>
+            <strong>Johnsongrass</strong>
+            <small>Tall, seed-heavy, rhizomatous spreader</small>
+          </button>
+          <button class="grass-card reveal" data-grass="bahia">
+            <span class="card-kicker">Paspalum notatum</span>
+            <strong>Bahiagrass</strong>
+            <small>Introduced turf and pasture grass</small>
+          </button>
+        </div>
+
+        <article class="grass-profile reveal" id="grassProfile" aria-live="polite"></article>
+      </section>
+
+      <section class="section split" id="why-care">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Why you should care</p>
+          <h2>Monocultures simplify the living system your yard sits inside.</h2>
+          <p>
+            Southeast Texas is not just “hot and wet.” It is coastal prairie, piney woods edge, bayou corridor,
+            wetland, clay, sand, and stormwater all stacked together. The ground layer decides whether that system
+            absorbs rain, feeds wildlife, or sheds water like a parking lot with better PR.
+          </p>
+        </div>
+
+        <div class="impact-stack">
+          <article class="impact-card reveal">
+            <span class="icon">01</span>
+            <h3>They create monocultures</h3>
+            <p>
+              Aggressive lawn grasses form dense mats that leave little room for wildflowers, sedges, seedlings,
+              and the seasonal variety native insects evolved to use.
+            </p>
+          </article>
+          <article class="impact-card reveal">
+            <span class="icon">02</span>
+            <h3>They starve native food webs</h3>
+            <p>
+              Many native caterpillars and specialist insects cannot eat non-native turf. Fewer insects means less
+              food for birds, frogs, lizards, bats, and fish that depend on insect pulses.
+            </p>
+          </article>
+          <article class="impact-card reveal">
+            <span class="icon">03</span>
+            <h3>They weaken storm resilience</h3>
+            <p>
+              Short turf roots do not hold or open soil like deep native roots. During Gulf downpours, compacted
+              lawns can shed water, increasing pooling, erosion, and runoff into bayous.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section lab" id="impact-lab">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Interactive impact lab</p>
+          <h2>Slide from turf-heavy to native-rich and watch the system change.</h2>
+        </div>
+
+        <div class="lab-panel reveal">
+          <label for="nativeSlider">
+            Native grass and wildflower coverage
+            <span id="nativePercent">50%</span>
+          </label>
+          <input id="nativeSlider" type="range" min="0" max="100" value="50" />
+
+          <div class="meter-grid" aria-live="polite">
+            <div class="meter">
+              <span>Habitat value</span>
+              <div class="meter-track"><i id="habitatMeter"></i></div>
+            </div>
+            <div class="meter">
+              <span>Stormwater absorption</span>
+              <div class="meter-track"><i id="waterMeter"></i></div>
+            </div>
+            <div class="meter">
+              <span>Erosion resistance</span>
+              <div class="meter-track"><i id="erosionMeter"></i></div>
+            </div>
+            <div class="meter">
+              <span>Mowing and input intensity</span>
+              <div class="meter-track warning"><i id="mowMeter"></i></div>
+            </div>
+          </div>
+
+          <p id="labNarrative" class="lab-narrative"></p>
+        </div>
+      </section>
+
+      <section class="section" id="native-benefits">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Native grasses are not weeds</p>
+          <h2>They are architecture, habitat, and stormwater infrastructure.</h2>
+          <p>
+            A native grass planting can be formal, soft, meadow-like, or sharply designed. The trick is choosing
+            the right species, repeating them intentionally, and giving edges enough order that the design reads as
+            “landscape” instead of “I gave up in August.”
+          </p>
+        </div>
+
+        <div class="native-showcase">
+          <article class="native-card reveal">
+            <div class="native-art little-bluestem"></div>
+            <h3>Little bluestem</h3>
+            <p>Blue-green summer texture, copper fall color, nesting structure, and deep prairie roots.</p>
+          </article>
+          <article class="native-card reveal">
+            <div class="native-art gulf-muhly"></div>
+            <h3>Gulf muhly</h3>
+            <p>Airy pink plumes for high curb appeal, pollinator cover, and Gulf Coast toughness.</p>
+          </article>
+          <article class="native-card reveal">
+            <div class="native-art switchgrass"></div>
+            <h3>Switchgrass</h3>
+            <p>Upright screens, seed for birds, and serious roots for soil stability.</p>
+          </article>
+          <article class="native-card reveal">
+            <div class="native-art inland-sea-oats"></div>
+            <h3>Inland sea oats</h3>
+            <p>Graceful shade-tolerant seed heads for woodland edges and moist corners.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="action-plan">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Practical path forward</p>
+          <h2>Replace the monoculture without turning your yard into a science project.</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <span>1</span>
+            <div>
+              <h3>Start with one useful zone</h3>
+              <p>Convert a wet ditch edge, fence line, sunny corner, or drainage path before replacing the whole lawn.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>2</span>
+            <div>
+              <h3>Remove runners and seed sources</h3>
+              <p>Repeated cutting, solarization, sheet mulching, or careful herbicide use may be needed for rhizomatous invaders.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>3</span>
+            <div>
+              <h3>Plant layers, not a single replacement</h3>
+              <p>Blend grasses with sedges, rushes, and wildflowers so insects have food across more of the year.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>4</span>
+            <div>
+              <h3>Design the edge</h3>
+              <p>Use paths, mowed borders, stones, or repeated drifts to make native plantings look intentional from the street.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section quiz-section">
+        <div class="quiz-card reveal">
+          <p class="eyebrow">Quick check</p>
+          <h2>Which yard upgrade helps the food chain fastest?</h2>
+          <div class="quiz-options" role="group" aria-label="Quiz answers">
+            <button data-answer="wrong">Mow lower and fertilize more often</button>
+            <button data-answer="right">Add a native grass and wildflower bed</button>
+            <button data-answer="wrong">Replace plants with gravel and plastic edging</button>
+          </div>
+          <p id="quizResult" class="quiz-result" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Built for Southeast Texas homeowners who want yards that look good, hold soil, slow water, and feed
+        something besides the mower.
+      </p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
